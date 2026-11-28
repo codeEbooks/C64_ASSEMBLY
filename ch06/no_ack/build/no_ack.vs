@@ -1,0 +1,36 @@
+
+al C:0450 .PLAYER_ROW
+al C:00fa .RASTER_LINE
+al C:d011 .VIC_CTRL1
+al C:d800 .COLOR_RAM
+al C:ea81 .KERNAL_IRQ_EXIT
+al C:0314 .IRQ_VECTOR
+al C:d020 .BORDER
+al C:0400 .SCREEN
+al C:ea31 .KERNAL_IRQ
+al C:d012 .VIC_RASTER
+al C:ffe1 .KERNAL_STOP
+al C:d01a .VIC_IRQ_ENABLE
+al C:d019 .VIC_IRQ_STATUS
+al C:d850 .PLAYER_COLOR
+
+al C:08f0 .frame_div
+al C:08af .chain_kernal
+al C:082a .main_loop
+al C:08d3 .draw_player
+al C:087b .remove_irq
+al C:08f1 .player_x
+al C:0848 .install_irq
+al C:08c0 .no_frame
+al C:083f .poll_stop
+al C:08b2 .take_frame
+al C:089e .raster_hit
+al C:08ec .old_irq
+al C:08d2 .step_done
+al C:0897 .raster_irq
+al C:0810 .start
+al C:08f2 .old_x
+al C:08ef .frame_tick
+al C:08c3 .step_player
+al C:08ee .frame_ready
+al C:080c .basic_end

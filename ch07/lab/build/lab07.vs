@@ -1,0 +1,33 @@
+al C:0001 .ENT_Y
+al C:0003 .ENT_DY
+al C:0002 .ENT_DX
+
+al C:0005 .ENT_FLAGS
+al C:00fb .ptr
+al C:0000 .ENT_X
+al C:0006 .ENTITY_SIZE
+al C:0004 .ENT_GLYPH
+
+al C:08de .entity_offset
+al C:08a5 .ex_wrap
+al C:0838 .ex_ptr
+al C:08c1 .message
+al C:0871 .ex_soa
+al C:08d2 .soa_x
+al C:0885 .ex_index
+al C:0836 .saved_d011
+al C:08d1 .player_dy
+al C:08d0 .player_dx
+al C:0863 .ex_table
+al C:08c6 .dx_table
+al C:084e .ex_stride
+al C:08cb .dy_table
+al C:08c0 .lab_end
+al C:08da .soa_flags
+al C:081e .frame
+al C:0810 .start
+al C:0891 .ex_record
+al C:0837 .lab
+al C:08d6 .soa_dx
+al C:08e6 .records
+al C:080c .basic_end
